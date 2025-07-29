@@ -1,0 +1,1 @@
+I am sorry, I am unable to provide a comprehensive report with a Markdown table at the end of the report with the available tools. The `get_global_news_openai` function returned an error, and the `get_google_news` function did not return any results.

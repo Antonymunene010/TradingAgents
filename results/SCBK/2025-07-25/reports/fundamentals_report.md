@@ -1,0 +1,3 @@
+Okay, I have retrieved the fundamental information for SCBK as of 2025-07-25. Unfortunately, the API returned an empty response, indicating no fundamental news was found.
+
+Given the lack of information, I cannot provide a comprehensive report or make any informed analysis or insights. I recommend checking again later or using alternative data sources to gather the necessary fundamental information for SCBK.

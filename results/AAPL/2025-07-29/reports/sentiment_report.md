@@ -1,0 +1,1 @@
+I apologize, I am unable to proceed with fetching news about AAPL since I encountered an error with the OpenAI API key. I am unable to access social media sentiment or company specific news without a properly configured API key.

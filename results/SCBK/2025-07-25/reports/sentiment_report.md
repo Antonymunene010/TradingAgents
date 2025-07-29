@@ -1,0 +1,1 @@
+I am sorry, I am unable to retrieve company-specific news and social media sentiment analysis for SCBK at this time. The tool I have access to is unable to fetch the necessary data.
